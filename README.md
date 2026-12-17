@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/MichaelCamacho710/MichaelCamacho710/refs/heads/main/banner-github.png" alt="Presentación profesional de Michael Estiven Camacho Castillo" width="100%" />
+<img src="https://michaelcamacho710.github.io/MICHAELportafolio/medios/portafolio-preview.png" alt="Presentación profesional de Michael Estiven Camacho Castillo" width="100%" />
 
 # ¡Hola! Soy Michael Camacho 👋
 
